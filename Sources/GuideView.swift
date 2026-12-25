@@ -18,7 +18,7 @@ struct GuideView: View {
             }
             ScrollView {
                 VStack(spacing: 20) {
-                    Image(systemName: steps[step].0).font(.system(size: 56)).foregroundStyle(Theme.silver).padding(.top, 24)
+                    Image(systemName: steps[step].0).font(.system(size: 56)).foregroundStyle(Theme.silver).padding(.top, 24).accessibilityHidden(true)
                     Text(verbatim: steps[step].1).font(.title2.bold())
                     Text(verbatim: steps[step].2).font(.body)
                 }

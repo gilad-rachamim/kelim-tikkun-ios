@@ -91,6 +91,17 @@ final class TikkunUITests: XCTestCase {
         shot("8-mishpatim")
     }
 
+    func testPagingRightToLeft() {
+        launch()
+        _ = waitColumn()
+        let counter = app.staticTexts["counter"].firstMatch
+        XCTAssertTrue(counter.label.hasPrefix("עמודה א "), counter.label)
+        // בקריאה מימין לשמאל העמוד הבא נמצא משמאל, ולכן מחליקים ימינה
+        app.scrollViews.firstMatch.swipeRight()
+        sleep(1); shot("13-page2")
+        XCTAssertTrue(counter.label.hasPrefix("עמודה ב "), counter.label)
+    }
+
     func testPeekWithYad() {
         launch()
         _ = waitColumn()

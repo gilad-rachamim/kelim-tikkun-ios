@@ -5,7 +5,7 @@ final class ColumnCanvas: UIView {
     var lines: [Line] = []
     var mode: Mode = .tikkun
     var size = 23.0
-    static let margin = 26.0
+    static let margin = 30.0
     static func lineHeight(_ size: Double) -> Double { ceil(size * 1.85) }
 
     override func draw(_ rect: CGRect) {
@@ -13,7 +13,7 @@ final class ColumnCanvas: UIView {
         let right = bounds.width - Self.margin
         let base = Double(Typeset.font(.chumash, size).ascender)
         let numberAttrs: [NSAttributedString.Key: Any] = [
-            .font: Typeset.font(.chumash, size * 0.5), .foregroundColor: Typeset.ink.withAlphaComponent(0.65),
+            .font: Typeset.font(.chumash, size * 0.42), .foregroundColor: Typeset.ink.withAlphaComponent(0.65),
         ]
         for (n, line) in lines.enumerated() {
             let baseline = Double(n) * lh + lh * 0.68

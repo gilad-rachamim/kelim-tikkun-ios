@@ -99,9 +99,10 @@ enum Engine {
     }
 
     static func hebrewNumber(_ n: Int) -> String {
-        let hundreds = ["", "ק", "ר", "ש", "ת"], tens = ["", "י", "כ", "ל", "מ", "נ", "ס", "ע", "פ", "צ"]
+        let hundreds = ["", "ק", "ר", "ש"], tens = ["", "י", "כ", "ל", "מ", "נ", "ס", "ע", "פ", "צ"]
         let ones = ["", "א", "ב", "ג", "ד", "ה", "ו", "ז", "ח", "ט"]
-        var s = hundreds[min(n / 100, 4)]
+        // מעל ת: תק, תר, תש...
+        var s = String(repeating: "ת", count: n / 400) + hundreds[n % 400 / 100]
         let r = n % 100
         if r == 15 { s += "טו" } else if r == 16 { s += "טז" } else { s += tens[r / 10] + ones[r % 10] }
         return s
