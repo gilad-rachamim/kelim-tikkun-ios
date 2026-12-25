@@ -1,0 +1,1057 @@
+2026-01-03	vayechi	
+2026-01-10	shemot	
+2026-01-17	vaera	
+2026-01-24	bo	
+2026-01-31	beshalach	
+2026-02-07	yitro	
+2026-02-14	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2026-02-21	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2026-02-28	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2026-03-07	ki-tisa	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2026-03-14	vayakhel+pekudei	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2026-03-21	vayikra	
+2026-03-28	tzav	
+2026-04-11	shmini	
+2026-04-18	tazria+metzora	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2026-04-25	achrei-mot+kedoshim	
+2026-05-02	emor	
+2026-05-09	behar+bechukotai	
+2026-05-16	bamidbar	
+2026-05-23	nasso	
+2026-05-30	behaalotcha	
+2026-06-06	shlach	
+2026-06-13	korach	
+2026-06-20	chukat	
+2026-06-27	balak	
+2026-07-04	pinchas	
+2026-07-11	matot+masei	
+2026-07-18	devarim	
+2026-07-25	vaetchanan	
+2026-08-01	eikev	
+2026-08-08	reeh	
+2026-08-15	shoftim	
+2026-08-22	ki-teitzei	
+2026-08-29	ki-tavo	
+2026-09-05	nitzavim+vayeilech	
+2026-09-19	haazinu	
+2026-10-03	vzot-haberachah	
+2026-10-10	bereshit	
+2026-10-17	noach	
+2026-10-24	lech-lecha	
+2026-10-31	vayera	
+2026-11-07	chayei-sara	
+2026-11-14	toldot	
+2026-11-21	vayetzei	
+2026-11-28	vayishlach	
+2026-12-05	vayeshev	{"why":"שבת חנוכה","over":{"7":[[3,7,1,7,17]]}}
+2026-12-12	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,54,8,4]]}}
+2026-12-19	vayigash	
+2026-12-26	vayechi	
+2027-01-02	shemot	
+2027-01-09	vaera	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2027-01-16	bo	
+2027-01-23	beshalach	
+2027-01-30	yitro	
+2027-02-06	mishpatim	
+2027-02-13	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2027-02-20	tetzaveh	
+2027-02-27	ki-tisa	
+2027-03-06	vayakhel	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2027-03-13	pekudei	
+2027-03-20	vayikra	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2027-03-27	tzav	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2027-04-03	shmini	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2027-04-10	tazria	
+2027-04-17	metzora	
+2027-05-01	achrei-mot	
+2027-05-08	kedoshim	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2027-05-15	emor	
+2027-05-22	behar	
+2027-05-29	bechukotai	
+2027-06-05	bamidbar	
+2027-06-12	nasso	
+2027-06-19	behaalotcha	
+2027-06-26	shlach	
+2027-07-03	korach	
+2027-07-10	chukat	
+2027-07-17	balak	
+2027-07-24	pinchas	
+2027-07-31	matot+masei	
+2027-08-07	devarim	
+2027-08-14	vaetchanan	
+2027-08-21	eikev	
+2027-08-28	reeh	
+2027-09-04	shoftim	
+2027-09-11	ki-teitzei	
+2027-09-18	ki-tavo	
+2027-09-25	nitzavim+vayeilech	
+2027-10-09	haazinu	
+2027-10-23	vzot-haberachah	
+2027-10-30	bereshit	
+2027-11-06	noach	
+2027-11-13	lech-lecha	
+2027-11-20	vayera	
+2027-11-27	chayei-sara	
+2027-12-04	toldot	
+2027-12-11	vayetzei	
+2027-12-18	vayishlach	
+2027-12-25	vayeshev	{"why":"שבת חנוכה","over":{"7":[[3,7,1,7,17]]}}
+2028-01-01	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,54,8,4]]}}
+2028-01-08	vayigash	
+2028-01-15	vayechi	
+2028-01-22	shemot	
+2028-01-29	vaera	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2028-02-05	bo	
+2028-02-12	beshalach	
+2028-02-19	yitro	
+2028-02-26	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2028-03-04	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2028-03-11	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2028-03-18	ki-tisa	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2028-03-25	vayakhel+pekudei	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2028-04-01	vayikra	
+2028-04-08	tzav	
+2028-04-22	shmini	
+2028-04-29	tazria+metzora	
+2028-05-06	achrei-mot+kedoshim	
+2028-05-13	emor	
+2028-05-20	behar+bechukotai	
+2028-05-27	bamidbar	
+2028-06-03	nasso	
+2028-06-10	behaalotcha	
+2028-06-17	shlach	
+2028-06-24	korach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2028-07-01	chukat	
+2028-07-08	balak	
+2028-07-15	pinchas	
+2028-07-22	matot+masei	
+2028-07-29	devarim	
+2028-08-05	vaetchanan	
+2028-08-12	eikev	
+2028-08-19	reeh	
+2028-08-26	shoftim	
+2028-09-02	ki-teitzei	
+2028-09-09	ki-tavo	
+2028-09-16	nitzavim+vayeilech	
+2028-09-23	haazinu	
+2028-10-12	vzot-haberachah	
+2028-10-14	bereshit	
+2028-10-21	noach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2028-10-28	lech-lecha	
+2028-11-04	vayera	
+2028-11-11	chayei-sara	
+2028-11-18	toldot	
+2028-11-25	vayetzei	
+2028-12-02	vayishlach	
+2028-12-09	vayeshev	
+2028-12-16	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,30,7,35]]}}
+2028-12-23	vayigash	
+2028-12-30	vayechi	
+2029-01-06	shemot	
+2029-01-13	vaera	
+2029-01-20	bo	
+2029-01-27	beshalach	
+2029-02-03	yitro	
+2029-02-10	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2029-02-17	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2029-02-24	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2029-03-03	ki-tisa	
+2029-03-10	vayakhel+pekudei	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2029-03-17	vayikra	{"why":"שבת החודש","over":{"5":[[2,4,27,5,26]],"6":[[3,28,9,28,15]],"7":[[1,12,1,12,20]]}}
+2029-03-24	tzav	
+2029-04-07	shmini	
+2029-04-14	tazria+metzora	
+2029-04-21	achrei-mot+kedoshim	
+2029-04-28	emor	
+2029-05-05	behar	
+2029-05-12	bechukotai	
+2029-05-19	bamidbar	
+2029-05-26	nasso	
+2029-06-02	behaalotcha	
+2029-06-09	shlach	
+2029-06-16	korach	
+2029-06-23	chukat	
+2029-06-30	balak	
+2029-07-07	pinchas	
+2029-07-14	matot+masei	
+2029-07-21	devarim	
+2029-07-28	vaetchanan	
+2029-08-04	eikev	
+2029-08-11	reeh	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2029-08-18	shoftim	
+2029-08-25	ki-teitzei	
+2029-09-01	ki-tavo	
+2029-09-08	nitzavim	
+2029-09-15	vayeilech	
+2029-09-22	haazinu	
+2029-10-01	vzot-haberachah	
+2029-10-06	bereshit	
+2029-10-13	noach	
+2029-10-20	lech-lecha	
+2029-10-27	vayera	
+2029-11-03	chayei-sara	
+2029-11-10	toldot	
+2029-11-17	vayetzei	
+2029-11-24	vayishlach	
+2029-12-01	vayeshev	
+2029-12-08	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,48,7,53]]}}
+2029-12-15	vayigash	
+2029-12-22	vayechi	
+2029-12-29	shemot	
+2030-01-05	vaera	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2030-01-12	bo	
+2030-01-19	beshalach	
+2030-01-26	yitro	
+2030-02-02	mishpatim	
+2030-02-09	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2030-02-16	tetzaveh	
+2030-02-23	ki-tisa	
+2030-03-02	vayakhel	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2030-03-09	pekudei	
+2030-03-16	vayikra	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2030-03-23	tzav	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2030-03-30	shmini	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2030-04-06	tazria	
+2030-04-13	metzora	
+2030-04-27	achrei-mot	
+2030-05-04	kedoshim	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2030-05-11	emor	
+2030-05-18	behar	
+2030-05-25	bechukotai	
+2030-06-01	bamidbar	
+2030-06-08	nasso	
+2030-06-15	behaalotcha	
+2030-06-22	shlach	
+2030-06-29	korach	
+2030-07-06	chukat	
+2030-07-13	balak	
+2030-07-20	pinchas	
+2030-07-27	matot+masei	
+2030-08-03	devarim	
+2030-08-10	vaetchanan	
+2030-08-17	eikev	
+2030-08-24	reeh	
+2030-08-31	shoftim	
+2030-09-07	ki-teitzei	
+2030-09-14	ki-tavo	
+2030-09-21	nitzavim+vayeilech	
+2030-10-05	haazinu	
+2030-10-19	vzot-haberachah	
+2030-10-26	bereshit	
+2030-11-02	noach	
+2030-11-09	lech-lecha	
+2030-11-16	vayera	
+2030-11-23	chayei-sara	
+2030-11-30	toldot	
+2030-12-07	vayetzei	
+2030-12-14	vayishlach	
+2030-12-21	vayeshev	{"why":"שבת חנוכה","over":{"7":[[3,7,1,7,17]]}}
+2030-12-28	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,54,8,4]]}}
+2031-01-04	vayigash	
+2031-01-11	vayechi	
+2031-01-18	shemot	
+2031-01-25	vaera	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2031-02-01	bo	
+2031-02-08	beshalach	
+2031-02-15	yitro	
+2031-02-22	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2031-03-01	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2031-03-08	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2031-03-15	ki-tisa	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2031-03-22	vayakhel+pekudei	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2031-03-29	vayikra	
+2031-04-05	tzav	
+2031-04-19	shmini	
+2031-04-26	tazria+metzora	
+2031-05-03	achrei-mot+kedoshim	
+2031-05-10	emor	
+2031-05-17	behar+bechukotai	
+2031-05-24	bamidbar	
+2031-05-31	nasso	
+2031-06-07	behaalotcha	
+2031-06-14	shlach	
+2031-06-21	korach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2031-06-28	chukat	
+2031-07-05	balak	
+2031-07-12	pinchas	
+2031-07-19	matot+masei	
+2031-07-26	devarim	
+2031-08-02	vaetchanan	
+2031-08-09	eikev	
+2031-08-16	reeh	
+2031-08-23	shoftim	
+2031-08-30	ki-teitzei	
+2031-09-06	ki-tavo	
+2031-09-13	nitzavim+vayeilech	
+2031-09-20	haazinu	
+2031-10-09	vzot-haberachah	
+2031-10-11	bereshit	
+2031-10-18	noach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2031-10-25	lech-lecha	
+2031-11-01	vayera	
+2031-11-08	chayei-sara	
+2031-11-15	toldot	
+2031-11-22	vayetzei	
+2031-11-29	vayishlach	
+2031-12-06	vayeshev	
+2031-12-13	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,30,7,35]]}}
+2031-12-20	vayigash	
+2031-12-27	vayechi	
+2032-01-03	shemot	
+2032-01-10	vaera	
+2032-01-17	bo	
+2032-01-24	beshalach	
+2032-01-31	yitro	
+2032-02-07	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2032-02-14	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2032-02-21	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2032-02-28	ki-tisa	
+2032-03-06	vayakhel+pekudei	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2032-03-13	vayikra	{"why":"שבת החודש","over":{"5":[[2,4,27,5,26]],"6":[[3,28,9,28,15]],"7":[[1,12,1,12,20]]}}
+2032-03-20	tzav	
+2032-04-03	shmini	
+2032-04-10	tazria+metzora	
+2032-04-17	achrei-mot+kedoshim	
+2032-04-24	emor	
+2032-05-01	behar	
+2032-05-08	bechukotai	
+2032-05-15	bamidbar	
+2032-05-22	nasso	
+2032-05-29	behaalotcha	
+2032-06-05	shlach	
+2032-06-12	korach	
+2032-06-19	chukat	
+2032-06-26	balak	
+2032-07-03	pinchas	
+2032-07-10	matot+masei	
+2032-07-17	devarim	
+2032-07-24	vaetchanan	
+2032-07-31	eikev	
+2032-08-07	reeh	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2032-08-14	shoftim	
+2032-08-21	ki-teitzei	
+2032-08-28	ki-tavo	
+2032-09-04	nitzavim	
+2032-09-11	vayeilech	
+2032-09-18	haazinu	
+2032-09-27	vzot-haberachah	
+2032-10-02	bereshit	
+2032-10-09	noach	
+2032-10-16	lech-lecha	
+2032-10-23	vayera	
+2032-10-30	chayei-sara	
+2032-11-06	toldot	
+2032-11-13	vayetzei	
+2032-11-20	vayishlach	
+2032-11-27	vayeshev	
+2032-12-04	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,48,7,53]]}}
+2032-12-11	vayigash	
+2032-12-18	vayechi	
+2032-12-25	shemot	
+2033-01-01	vaera	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2033-01-08	bo	
+2033-01-15	beshalach	
+2033-01-22	yitro	
+2033-01-29	mishpatim	
+2033-02-05	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2033-02-12	tetzaveh	
+2033-02-19	ki-tisa	
+2033-02-26	vayakhel	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2033-03-05	pekudei	
+2033-03-12	vayikra	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2033-03-19	tzav	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2033-03-26	shmini	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2033-04-02	tazria	
+2033-04-09	metzora	
+2033-04-23	achrei-mot	
+2033-04-30	kedoshim	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2033-05-07	emor	
+2033-05-14	behar	
+2033-05-21	bechukotai	
+2033-05-28	bamidbar	
+2033-06-04	nasso	
+2033-06-11	behaalotcha	
+2033-06-18	shlach	
+2033-06-25	korach	
+2033-07-02	chukat	
+2033-07-09	balak	
+2033-07-16	pinchas	
+2033-07-23	matot+masei	
+2033-07-30	devarim	
+2033-08-06	vaetchanan	
+2033-08-13	eikev	
+2033-08-20	reeh	
+2033-08-27	shoftim	
+2033-09-03	ki-teitzei	
+2033-09-10	ki-tavo	
+2033-09-17	nitzavim+vayeilech	
+2033-10-01	haazinu	
+2033-10-15	vzot-haberachah	
+2033-10-22	bereshit	
+2033-10-29	noach	
+2033-11-05	lech-lecha	
+2033-11-12	vayera	
+2033-11-19	chayei-sara	
+2033-11-26	toldot	
+2033-12-03	vayetzei	
+2033-12-10	vayishlach	
+2033-12-17	vayeshev	{"why":"שבת חנוכה","over":{"7":[[3,7,1,7,17]]}}
+2033-12-24	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,54,8,4]]}}
+2033-12-31	vayigash	
+2034-01-07	vayechi	
+2034-01-14	shemot	
+2034-01-21	vaera	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2034-01-28	bo	
+2034-02-04	beshalach	
+2034-02-11	yitro	
+2034-02-18	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2034-02-25	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2034-03-04	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2034-03-11	ki-tisa	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2034-03-18	vayakhel+pekudei	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2034-03-25	vayikra	
+2034-04-01	tzav	
+2034-04-15	shmini	
+2034-04-22	tazria+metzora	
+2034-04-29	achrei-mot+kedoshim	
+2034-05-06	emor	
+2034-05-13	behar+bechukotai	
+2034-05-20	bamidbar	
+2034-05-27	nasso	
+2034-06-03	behaalotcha	
+2034-06-10	shlach	
+2034-06-17	korach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2034-06-24	chukat	
+2034-07-01	balak	
+2034-07-08	pinchas	
+2034-07-15	matot+masei	
+2034-07-22	devarim	
+2034-07-29	vaetchanan	
+2034-08-05	eikev	
+2034-08-12	reeh	
+2034-08-19	shoftim	
+2034-08-26	ki-teitzei	
+2034-09-02	ki-tavo	
+2034-09-09	nitzavim+vayeilech	
+2034-09-16	haazinu	
+2034-10-05	vzot-haberachah	
+2034-10-07	bereshit	
+2034-10-14	noach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2034-10-21	lech-lecha	
+2034-10-28	vayera	
+2034-11-04	chayei-sara	
+2034-11-11	toldot	
+2034-11-18	vayetzei	
+2034-11-25	vayishlach	
+2034-12-02	vayeshev	
+2034-12-09	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,24,7,29]]}}
+2034-12-16	vayigash	
+2034-12-23	vayechi	
+2034-12-30	shemot	
+2035-01-06	vaera	
+2035-01-13	bo	
+2035-01-20	beshalach	
+2035-01-27	yitro	
+2035-02-03	mishpatim	
+2035-02-10	terumah	{"why":"שבת ראש חודש","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]],"7":[[3,28,9,28,15]]}}
+2035-02-17	tetzaveh	
+2035-02-24	ki-tisa	
+2035-03-03	vayakhel	
+2035-03-10	pekudei	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2035-03-17	vayikra	
+2035-03-24	tzav	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2035-03-31	shmini	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2035-04-07	tazria	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2035-04-14	metzora	
+2035-04-21	achrei-mot	
+2035-05-05	kedoshim	
+2035-05-12	emor	
+2035-05-19	behar	
+2035-05-26	bechukotai	
+2035-06-02	bamidbar	
+2035-06-09	nasso	
+2035-06-16	behaalotcha	
+2035-06-23	shlach	
+2035-06-30	korach	
+2035-07-07	chukat	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2035-07-14	balak	
+2035-07-21	pinchas	
+2035-07-28	matot	
+2035-08-04	masei	
+2035-08-11	devarim	
+2035-08-18	vaetchanan	
+2035-08-25	eikev	
+2035-09-01	reeh	
+2035-09-08	shoftim	
+2035-09-15	ki-teitzei	
+2035-09-22	ki-tavo	
+2035-09-29	nitzavim+vayeilech	
+2035-10-06	haazinu	
+2035-10-25	vzot-haberachah	
+2035-10-27	bereshit	
+2035-11-03	noach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2035-11-10	lech-lecha	
+2035-11-17	vayera	
+2035-11-24	chayei-sara	
+2035-12-01	toldot	
+2035-12-08	vayetzei	
+2035-12-15	vayishlach	
+2035-12-22	vayeshev	
+2035-12-29	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,30,7,35]]}}
+2036-01-05	vayigash	
+2036-01-12	vayechi	
+2036-01-19	shemot	
+2036-01-26	vaera	
+2036-02-02	bo	
+2036-02-09	beshalach	
+2036-02-16	yitro	
+2036-02-23	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2036-03-01	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2036-03-08	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2036-03-15	ki-tisa	
+2036-03-22	vayakhel+pekudei	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2036-03-29	vayikra	{"why":"שבת החודש","over":{"5":[[2,4,27,5,26]],"6":[[3,28,9,28,15]],"7":[[1,12,1,12,20]]}}
+2036-04-05	tzav	
+2036-04-19	shmini	
+2036-04-26	tazria+metzora	
+2036-05-03	achrei-mot+kedoshim	
+2036-05-10	emor	
+2036-05-17	behar	
+2036-05-24	bechukotai	
+2036-05-31	bamidbar	
+2036-06-07	nasso	
+2036-06-14	behaalotcha	
+2036-06-21	shlach	
+2036-06-28	korach	
+2036-07-05	chukat	
+2036-07-12	balak	
+2036-07-19	pinchas	
+2036-07-26	matot+masei	
+2036-08-02	devarim	
+2036-08-09	vaetchanan	
+2036-08-16	eikev	
+2036-08-23	reeh	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2036-08-30	shoftim	
+2036-09-06	ki-teitzei	
+2036-09-13	ki-tavo	
+2036-09-20	nitzavim	
+2036-09-27	vayeilech	
+2036-10-04	haazinu	
+2036-10-13	vzot-haberachah	
+2036-10-18	bereshit	
+2036-10-25	noach	
+2036-11-01	lech-lecha	
+2036-11-08	vayera	
+2036-11-15	chayei-sara	
+2036-11-22	toldot	
+2036-11-29	vayetzei	
+2036-12-06	vayishlach	
+2036-12-13	vayeshev	
+2036-12-20	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,48,7,53]]}}
+2036-12-27	vayigash	
+2037-01-03	vayechi	
+2037-01-10	shemot	
+2037-01-17	vaera	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2037-01-24	bo	
+2037-01-31	beshalach	
+2037-02-07	yitro	
+2037-02-14	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2037-02-21	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2037-02-28	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2037-03-07	ki-tisa	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2037-03-14	vayakhel+pekudei	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2037-03-21	vayikra	
+2037-03-28	tzav	
+2037-04-11	shmini	
+2037-04-18	tazria+metzora	
+2037-04-25	achrei-mot+kedoshim	
+2037-05-02	emor	
+2037-05-09	behar+bechukotai	
+2037-05-16	bamidbar	
+2037-05-23	nasso	
+2037-05-30	behaalotcha	
+2037-06-06	shlach	
+2037-06-13	korach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2037-06-20	chukat	
+2037-06-27	balak	
+2037-07-04	pinchas	
+2037-07-11	matot+masei	
+2037-07-18	devarim	
+2037-07-25	vaetchanan	
+2037-08-01	eikev	
+2037-08-08	reeh	
+2037-08-15	shoftim	
+2037-08-22	ki-teitzei	
+2037-08-29	ki-tavo	
+2037-09-05	nitzavim+vayeilech	
+2037-09-12	haazinu	
+2037-10-01	vzot-haberachah	
+2037-10-03	bereshit	
+2037-10-10	noach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2037-10-17	lech-lecha	
+2037-10-24	vayera	
+2037-10-31	chayei-sara	
+2037-11-07	toldot	
+2037-11-14	vayetzei	
+2037-11-21	vayishlach	
+2037-11-28	vayeshev	
+2037-12-05	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,24,7,29]]}}
+2037-12-12	vayigash	
+2037-12-19	vayechi	
+2037-12-26	shemot	
+2038-01-02	vaera	
+2038-01-09	bo	
+2038-01-16	beshalach	
+2038-01-23	yitro	
+2038-01-30	mishpatim	
+2038-02-06	terumah	{"why":"שבת ראש חודש","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]],"7":[[3,28,9,28,15]]}}
+2038-02-13	tetzaveh	
+2038-02-20	ki-tisa	
+2038-02-27	vayakhel	
+2038-03-06	pekudei	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2038-03-13	vayikra	
+2038-03-20	tzav	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2038-03-27	shmini	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2038-04-03	tazria	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2038-04-10	metzora	
+2038-04-17	achrei-mot	
+2038-05-01	kedoshim	
+2038-05-08	emor	
+2038-05-15	behar	
+2038-05-22	bechukotai	
+2038-05-29	bamidbar	
+2038-06-05	nasso	
+2038-06-12	behaalotcha	
+2038-06-19	shlach	
+2038-06-26	korach	
+2038-07-03	chukat	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2038-07-10	balak	
+2038-07-17	pinchas	
+2038-07-24	matot	
+2038-07-31	masei	
+2038-08-07	devarim	
+2038-08-14	vaetchanan	
+2038-08-21	eikev	
+2038-08-28	reeh	
+2038-09-04	shoftim	
+2038-09-11	ki-teitzei	
+2038-09-18	ki-tavo	
+2038-09-25	nitzavim+vayeilech	
+2038-10-02	haazinu	
+2038-10-21	vzot-haberachah	
+2038-10-23	bereshit	
+2038-10-30	noach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2038-11-06	lech-lecha	
+2038-11-13	vayera	
+2038-11-20	chayei-sara	
+2038-11-27	toldot	
+2038-12-04	vayetzei	
+2038-12-11	vayishlach	
+2038-12-18	vayeshev	
+2038-12-25	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,30,7,35]]}}
+2039-01-01	vayigash	
+2039-01-08	vayechi	
+2039-01-15	shemot	
+2039-01-22	vaera	
+2039-01-29	bo	
+2039-02-05	beshalach	
+2039-02-12	yitro	
+2039-02-19	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2039-02-26	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2039-03-05	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2039-03-12	ki-tisa	
+2039-03-19	vayakhel+pekudei	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2039-03-26	vayikra	{"why":"שבת החודש","over":{"5":[[2,4,27,5,26]],"6":[[3,28,9,28,15]],"7":[[1,12,1,12,20]]}}
+2039-04-02	tzav	
+2039-04-16	shmini	
+2039-04-23	tazria+metzora	
+2039-04-30	achrei-mot+kedoshim	
+2039-05-07	emor	
+2039-05-14	behar	
+2039-05-21	bechukotai	
+2039-05-28	bamidbar	
+2039-06-04	nasso	
+2039-06-11	behaalotcha	
+2039-06-18	shlach	
+2039-06-25	korach	
+2039-07-02	chukat	
+2039-07-09	balak	
+2039-07-16	pinchas	
+2039-07-23	matot+masei	
+2039-07-30	devarim	
+2039-08-06	vaetchanan	
+2039-08-13	eikev	
+2039-08-20	reeh	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2039-08-27	shoftim	
+2039-09-03	ki-teitzei	
+2039-09-10	ki-tavo	
+2039-09-17	nitzavim	
+2039-09-24	vayeilech	
+2039-10-01	haazinu	
+2039-10-10	vzot-haberachah	
+2039-10-15	bereshit	
+2039-10-22	noach	
+2039-10-29	lech-lecha	
+2039-11-05	vayera	
+2039-11-12	chayei-sara	
+2039-11-19	toldot	
+2039-11-26	vayetzei	
+2039-12-03	vayishlach	
+2039-12-10	vayeshev	
+2039-12-17	miketz	{"why":"שבת ראש חודש","over":{"5":[[0,43,16,44,17]],"6":[[3,28,9,28,15]],"7":[[3,7,42,7,47]]}}
+2039-12-24	vayigash	
+2039-12-31	vayechi	
+2040-01-07	shemot	
+2040-01-14	vaera	
+2040-01-21	bo	
+2040-01-28	beshalach	
+2040-02-04	yitro	
+2040-02-11	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2040-02-18	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2040-02-25	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2040-03-03	ki-tisa	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2040-03-10	vayakhel+pekudei	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2040-03-17	vayikra	
+2040-03-24	tzav	
+2040-04-07	shmini	
+2040-04-14	tazria+metzora	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2040-04-21	achrei-mot+kedoshim	
+2040-04-28	emor	
+2040-05-05	behar+bechukotai	
+2040-05-12	bamidbar	
+2040-05-19	nasso	
+2040-05-26	behaalotcha	
+2040-06-02	shlach	
+2040-06-09	korach	
+2040-06-16	chukat	
+2040-06-23	balak	
+2040-06-30	pinchas	
+2040-07-07	matot+masei	
+2040-07-14	devarim	
+2040-07-21	vaetchanan	
+2040-07-28	eikev	
+2040-08-04	reeh	
+2040-08-11	shoftim	
+2040-08-18	ki-teitzei	
+2040-08-25	ki-tavo	
+2040-09-01	nitzavim+vayeilech	
+2040-09-15	haazinu	
+2040-09-29	vzot-haberachah	
+2040-10-06	bereshit	
+2040-10-13	noach	
+2040-10-20	lech-lecha	
+2040-10-27	vayera	
+2040-11-03	chayei-sara	
+2040-11-10	toldot	
+2040-11-17	vayetzei	
+2040-11-24	vayishlach	
+2040-12-01	vayeshev	{"why":"שבת חנוכה","over":{"7":[[3,7,18,7,23]]}}
+2040-12-08	miketz	
+2040-12-15	vayigash	
+2040-12-22	vayechi	
+2040-12-29	shemot	
+2041-01-05	vaera	
+2041-01-12	bo	
+2041-01-19	beshalach	
+2041-01-26	yitro	
+2041-02-02	mishpatim	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2041-02-09	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2041-02-16	tetzaveh	
+2041-02-23	ki-tisa	
+2041-03-02	vayakhel	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2041-03-09	pekudei	
+2041-03-16	vayikra	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2041-03-23	tzav	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2041-03-30	shmini	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2041-04-06	tazria	
+2041-04-13	metzora	
+2041-04-27	achrei-mot	
+2041-05-04	kedoshim	
+2041-05-11	emor	
+2041-05-18	behar	
+2041-05-25	bechukotai	
+2041-06-01	bamidbar	
+2041-06-08	nasso	
+2041-06-15	behaalotcha	
+2041-06-22	shlach	
+2041-06-29	korach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2041-07-06	chukat	
+2041-07-13	balak	
+2041-07-20	pinchas	
+2041-07-27	matot+masei	
+2041-08-03	devarim	
+2041-08-10	vaetchanan	
+2041-08-17	eikev	
+2041-08-24	reeh	
+2041-08-31	shoftim	
+2041-09-07	ki-teitzei	
+2041-09-14	ki-tavo	
+2041-09-21	nitzavim+vayeilech	
+2041-09-28	haazinu	
+2041-10-17	vzot-haberachah	
+2041-10-19	bereshit	
+2041-10-26	noach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2041-11-02	lech-lecha	
+2041-11-09	vayera	
+2041-11-16	chayei-sara	
+2041-11-23	toldot	
+2041-11-30	vayetzei	
+2041-12-07	vayishlach	
+2041-12-14	vayeshev	
+2041-12-21	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,30,7,35]]}}
+2041-12-28	vayigash	
+2042-01-04	vayechi	
+2042-01-11	shemot	
+2042-01-18	vaera	
+2042-01-25	bo	
+2042-02-01	beshalach	
+2042-02-08	yitro	
+2042-02-15	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2042-02-22	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2042-03-01	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2042-03-08	ki-tisa	
+2042-03-15	vayakhel+pekudei	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2042-03-22	vayikra	{"why":"שבת החודש","over":{"5":[[2,4,27,5,26]],"6":[[3,28,9,28,15]],"7":[[1,12,1,12,20]]}}
+2042-03-29	tzav	
+2042-04-12	shmini	
+2042-04-19	tazria+metzora	
+2042-04-26	achrei-mot+kedoshim	
+2042-05-03	emor	
+2042-05-10	behar	
+2042-05-17	bechukotai	
+2042-05-24	bamidbar	
+2042-05-31	nasso	
+2042-06-07	behaalotcha	
+2042-06-14	shlach	
+2042-06-21	korach	
+2042-06-28	chukat	
+2042-07-05	balak	
+2042-07-12	pinchas	
+2042-07-19	matot+masei	
+2042-07-26	devarim	
+2042-08-02	vaetchanan	
+2042-08-09	eikev	
+2042-08-16	reeh	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2042-08-23	shoftim	
+2042-08-30	ki-teitzei	
+2042-09-06	ki-tavo	
+2042-09-13	nitzavim	
+2042-09-20	vayeilech	
+2042-09-27	haazinu	
+2042-10-06	vzot-haberachah	
+2042-10-11	bereshit	
+2042-10-18	noach	
+2042-10-25	lech-lecha	
+2042-11-01	vayera	
+2042-11-08	chayei-sara	
+2042-11-15	toldot	
+2042-11-22	vayetzei	
+2042-11-29	vayishlach	
+2042-12-06	vayeshev	
+2042-12-13	miketz	{"why":"שבת ראש חודש","over":{"5":[[0,43,16,44,17]],"6":[[3,28,9,28,15]],"7":[[3,7,42,7,47]]}}
+2042-12-20	vayigash	
+2042-12-27	vayechi	
+2043-01-03	shemot	
+2043-01-10	vaera	
+2043-01-17	bo	
+2043-01-24	beshalach	
+2043-01-31	yitro	
+2043-02-07	mishpatim	
+2043-02-14	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2043-02-21	tetzaveh	
+2043-02-28	ki-tisa	
+2043-03-07	vayakhel	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2043-03-14	pekudei	
+2043-03-21	vayikra	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2043-03-28	tzav	
+2043-04-04	shmini	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2043-04-11	tazria	{"why":"שבת החודש","over":{"5":[[2,13,40,13,59]],"6":[[3,28,9,28,15]],"7":[[1,12,1,12,20]]}}
+2043-04-18	metzora	
+2043-05-02	achrei-mot	
+2043-05-09	kedoshim	
+2043-05-16	emor	
+2043-05-23	behar	
+2043-05-30	bechukotai	
+2043-06-06	bamidbar	
+2043-06-13	nasso	
+2043-06-20	behaalotcha	
+2043-06-27	shlach	
+2043-07-04	korach	
+2043-07-11	chukat	
+2043-07-18	balak	
+2043-07-25	pinchas	
+2043-08-01	matot	
+2043-08-08	masei	
+2043-08-15	devarim	
+2043-08-22	vaetchanan	
+2043-08-29	eikev	
+2043-09-05	reeh	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2043-09-12	shoftim	
+2043-09-19	ki-teitzei	
+2043-09-26	ki-tavo	
+2043-10-03	nitzavim	
+2043-10-10	vayeilech	
+2043-10-17	haazinu	
+2043-10-26	vzot-haberachah	
+2043-10-31	bereshit	
+2043-11-07	noach	
+2043-11-14	lech-lecha	
+2043-11-21	vayera	
+2043-11-28	chayei-sara	
+2043-12-05	toldot	
+2043-12-12	vayetzei	
+2043-12-19	vayishlach	
+2043-12-26	vayeshev	
+2044-01-02	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,48,7,53]]}}
+2044-01-09	vayigash	
+2044-01-16	vayechi	
+2044-01-23	shemot	
+2044-01-30	vaera	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2044-02-06	bo	
+2044-02-13	beshalach	
+2044-02-20	yitro	
+2044-02-27	mishpatim	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2044-03-05	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2044-03-12	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2044-03-19	ki-tisa	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2044-03-26	vayakhel+pekudei	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2044-04-02	vayikra	
+2044-04-09	tzav	
+2044-04-23	shmini	
+2044-04-30	tazria+metzora	
+2044-05-07	achrei-mot+kedoshim	
+2044-05-14	emor	
+2044-05-21	behar+bechukotai	
+2044-05-28	bamidbar	
+2044-06-04	nasso	
+2044-06-11	behaalotcha	
+2044-06-18	shlach	
+2044-06-25	korach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2044-07-02	chukat	
+2044-07-09	balak	
+2044-07-16	pinchas	
+2044-07-23	matot+masei	
+2044-07-30	devarim	
+2044-08-06	vaetchanan	
+2044-08-13	eikev	
+2044-08-20	reeh	
+2044-08-27	shoftim	
+2044-09-03	ki-teitzei	
+2044-09-10	ki-tavo	
+2044-09-17	nitzavim+vayeilech	
+2044-09-24	haazinu	
+2044-10-13	vzot-haberachah	
+2044-10-15	bereshit	
+2044-10-22	noach	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2044-10-29	lech-lecha	
+2044-11-05	vayera	
+2044-11-12	chayei-sara	
+2044-11-19	toldot	
+2044-11-26	vayetzei	
+2044-12-03	vayishlach	
+2044-12-10	vayeshev	
+2044-12-17	miketz	{"why":"שבת חנוכה","over":{"7":[[3,7,24,7,29]]}}
+2044-12-24	vayigash	
+2044-12-31	vayechi	
+2045-01-07	shemot	
+2045-01-14	vaera	
+2045-01-21	bo	
+2045-01-28	beshalach	
+2045-02-04	yitro	
+2045-02-11	mishpatim	
+2045-02-18	terumah	{"why":"שבת שקלים","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]],"5":[[1,27,1,27,19]],"6":[[3,28,9,28,15]],"7":[[1,30,11,30,16]]}}
+2045-02-25	tetzaveh	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2045-03-04	ki-tisa	
+2045-03-11	vayakhel	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2045-03-18	pekudei	{"why":"שבת החודש","over":{"7":[[1,12,1,12,20]]}}
+2045-03-25	vayikra	
+2045-04-01	tzav	
+2045-04-15	shmini	
+2045-04-22	tazria+metzora	
+2045-04-29	achrei-mot+kedoshim	
+2045-05-06	emor	
+2045-05-13	behar+bechukotai	
+2045-05-20	bamidbar	
+2045-05-27	nasso	
+2045-06-03	behaalotcha	
+2045-06-10	shlach	
+2045-06-17	korach	
+2045-06-24	chukat	
+2045-07-01	balak	
+2045-07-08	pinchas	
+2045-07-15	matot+masei	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2045-07-22	devarim	
+2045-07-29	vaetchanan	
+2045-08-05	eikev	
+2045-08-12	reeh	
+2045-08-19	shoftim	
+2045-08-26	ki-teitzei	
+2045-09-02	ki-tavo	
+2045-09-09	nitzavim	
+2045-09-16	vayeilech	
+2045-09-23	haazinu	
+2045-10-03	vzot-haberachah	
+2045-10-07	bereshit	
+2045-10-14	noach	
+2045-10-21	lech-lecha	
+2045-10-28	vayera	
+2045-11-04	chayei-sara	
+2045-11-11	toldot	
+2045-11-18	vayetzei	
+2045-11-25	vayishlach	
+2045-12-02	vayeshev	
+2045-12-09	miketz	{"why":"שבת ראש חודש","over":{"5":[[0,43,16,44,17]],"6":[[3,28,9,28,15]],"7":[[3,7,42,7,47]]}}
+2045-12-16	vayigash	
+2045-12-23	vayechi	
+2045-12-30	shemot	
+2046-01-06	vaera	
+2046-01-13	bo	
+2046-01-20	beshalach	
+2046-01-27	yitro	
+2046-02-03	mishpatim	
+2046-02-10	terumah	{"why":"","over":{"1":[[1,25,17,25,40]],"2":[[1,26,1,26,14]]}}
+2046-02-17	tetzaveh	
+2046-02-24	ki-tisa	
+2046-03-03	vayakhel	{"why":"שבת שקלים","over":{"7":[[1,30,11,30,16]]}}
+2046-03-10	pekudei	
+2046-03-17	vayikra	{"why":"שבת זכור","over":{"7":[[4,25,17,25,19]]}}
+2046-03-24	tzav	
+2046-03-31	shmini	{"why":"שבת פרה","over":{"7":[[3,19,1,19,22]]}}
+2046-04-07	tazria	{"why":"שבת החודש","over":{"5":[[2,13,40,13,59]],"6":[[3,28,9,28,15]],"7":[[1,12,1,12,20]]}}
+2046-04-14	metzora	
+2046-04-28	achrei-mot	
+2046-05-05	kedoshim	
+2046-05-12	emor	
+2046-05-19	behar	
+2046-05-26	bechukotai	
+2046-06-02	bamidbar	
+2046-06-09	nasso	
+2046-06-16	behaalotcha	
+2046-06-23	shlach	
+2046-06-30	korach	
+2046-07-07	chukat	
+2046-07-14	balak	
+2046-07-21	pinchas	
+2046-07-28	matot	
+2046-08-04	masei	
+2046-08-11	devarim	
+2046-08-18	vaetchanan	
+2046-08-25	eikev	
+2046-09-01	reeh	{"why":"שבת ראש חודש","over":{"7":[[3,28,9,28,15]]}}
+2046-09-08	shoftim	
+2046-09-15	ki-teitzei	
+2046-09-22	ki-tavo	
+2046-09-29	nitzavim	
+2046-10-06	vayeilech	
+2046-10-13	haazinu	
+2046-10-22	vzot-haberachah	
+2046-10-27	bereshit	
+2046-11-03	noach	
+2046-11-10	lech-lecha	
+2046-11-17	vayera	
+2046-11-24	chayei-sara	
+2046-12-01	toldot	
+2046-12-08	vayetzei	
+2046-12-15	vayishlach	
+2046-12-22	vayeshev	
+2046-12-29	miketz	{"why":"שבת ראש חודש","over":{"5":[[0,43,16,44,17]],"6":[[3,28,9,28,15]],"7":[[3,7,42,7,47]]}}
