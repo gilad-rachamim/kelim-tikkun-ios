@@ -5,11 +5,10 @@ final class TikkunUITests: XCTestCase {
 
     override func setUp() { continueAfterFailure = true }
 
-    private func launch(api: String = "http://127.0.0.1:8765/ok") {
-        // הווים נקראים באפליקציה רק בתוך #if DEBUG
-        app.launchEnvironment = ["UITEST_RESET": "1", "UITEST_API": api]
-        // מדלג על מדריך הפתיחה (@AppStorage("seenGuide"))
-        app.launchArguments = ["-seenGuide", "YES"]
+    private func launch(_ env: [String: String] = [:], guide: Bool = false) {
+        app.launchEnvironment = ["UITEST_RESET": "1", "UITEST_DATE": "2026-12-25", "UITEST_FAKE_REC": "1"]
+            .merging(env) { $1 }
+        app.launchArguments = ["-seenGuide", guide ? "NO" : "YES"]
         app.launch()
     }
 
@@ -25,43 +24,111 @@ final class TikkunUITests: XCTestCase {
         do {
             try app.performAccessibilityAudit { issue in
                 print("AUDIT \(name): \(issue.compactDescription) | \(issue.element?.label ?? "-")")
-                return true // מדווחים, לא מפילים
+                return true
             }
         } catch { print("AUDIT \(name): failed to run \(error)") }
     }
 
-    private func has(_ part: String, _ wait: TimeInterval = 20) -> Bool {
-        app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", part)).firstMatch.waitForExistence(timeout: wait)
+    private var column: XCUIElement { app.descendants(matching: .any).matching(identifier: "column").firstMatch }
+
+    private func waitColumn() -> String {
+        XCTAssertTrue(column.waitForExistence(timeout: 20), "no column")
+        return column.label
     }
 
-    private func tap(_ label: String) {
-        let button = app.buttons[label].firstMatch
-        XCTAssertTrue(button.waitForExistence(timeout: 15), "missing button \(label)")
-        for _ in 0..<5 where !button.isHittable { app.swipeUp() }
-        button.tap()
+    func testGuide() {
+        launch(guide: true)
+        let next = app.buttons["next"]
+        XCTAssertTrue(next.waitForExistence(timeout: 20))
+        audit("0-guide1")
+        next.tap(); shot("0-guide2")
+        next.tap(); shot("0-guide3")
+        next.tap()
+        XCTAssertTrue(app.buttons["record"].waitForExistence(timeout: 10))
     }
 
-    func testFirstRunGuide() {
-        app.launchArguments = ["-seenGuide", "NO"]
-        app.launch()
-        audit("0-guide")
-    }
-
-    func testEveryTabOpens() {
+    func testHomeAndModes() {
         launch()
-        // אפליקציית web: לחכות שהדף ייטען לפני הצילום
-        if app.webViews.firstMatch.waitForExistence(timeout: 3) {
-            _ = app.webViews.staticTexts.firstMatch.waitForExistence(timeout: 20)
-        }
-        audit("1-home")
-        let tabs = app.tabBars.buttons
-        for i in 0..<tabs.count {
-            tabs.element(boundBy: i).tap()
-            audit("tab-\(i)")
-        }
-        XCTAssertEqual(app.state, .runningForeground)
+        let bare = waitColumn()
+        XCTAssertTrue(app.buttons["parasha"].label.contains("ויחי"), app.buttons["parasha"].label)
+        XCTAssertTrue(bare.hasPrefix("ויחי"), bare)
+        audit("1-home-tikkun")
+        app.buttons["חומש"].firstMatch.tap()
+        XCTAssertNotEqual(waitColumn(), bare)
+        audit("2-home-chumash")
     }
 
-    // להוסיף בדיקה לכל מסלול: הדרך הרגילה, סירוב להסכמה, מגבלה (api: ".../limit"),
-    // בלי רשת (api: "http://127.0.0.1:1/x"), ושהמקלדת לא מסתירה את הכפתור הראשי (isHittable)
+    func testLargeLettersAndKetivQere() {
+        launch(["UITEST_PARASHA": "bereshit"])
+        XCTAssertTrue(waitColumn().hasPrefix("בראשית ברא אלהים"))
+        shot("3-bereshit")
+        app.terminate()
+        launch(["UITEST_PARASHA": "vaetchanan", "UITEST_ALIYAH": "5", "UITEST_VERSE": "6:4"])
+        _ = waitColumn()
+        sleep(1); shot("4-shema")
+        for (name, p, a, v) in [("5-noach", "noach", "3", "8:17"), ("6-vzot", "vzot-haberachah", "0", "33:2")] {
+            app.terminate()
+            launch(["UITEST_PARASHA": p, "UITEST_ALIYAH": a, "UITEST_VERSE": v])
+            _ = waitColumn()
+            sleep(1); shot("\(name)-tikkun")
+            app.buttons["חומש"].firstMatch.tap()
+            sleep(1); shot("\(name)-chumash")
+            XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "qere-notes").firstMatch.waitForExistence(timeout: 10), name)
+        }
+    }
+
+    func testPickerAndSpecialShabbat() {
+        launch()
+        _ = waitColumn()
+        app.buttons["parasha"].tap()
+        let search = app.searchFields.firstMatch
+        XCTAssertTrue(search.waitForExistence(timeout: 10))
+        audit("7-picker")
+        search.tap()
+        search.typeText("משפטים")
+        app.buttons["משפטים"].firstMatch.tap()
+        XCTAssertTrue(waitColumn().hasPrefix("ואלה"))
+        shot("8-mishpatim")
+    }
+
+    func testPeekWithYad() {
+        launch()
+        _ = waitColumn()
+        let yad = app.buttons["yad"].firstMatch
+        XCTAssertTrue(yad.isHittable)
+        yad.press(forDuration: 1.5)
+        XCTAssertEqual(column.value as? String, "tikkun", "ההצצה נסגרת כשמרפים")
+    }
+
+    func testRecordingFlow() {
+        launch()
+        _ = waitColumn()
+        let record = app.buttons["record"]
+        XCTAssertFalse(app.buttons["play"].exists)
+        record.tap(); shot("9-recording")
+        record.tap()
+        let play = app.buttons["play"]
+        XCTAssertTrue(play.waitForExistence(timeout: 10))
+        XCTAssertEqual(app.buttons["aliyah-0"].value as? String, "מוקלט")
+        play.tap()
+        XCTAssertEqual(column.value as? String, "chumash")
+        shot("10-playing")
+        app.buttons["מחיקת ההקלטה"].tap()
+        let yes = app.buttons["כן, למחוק"].firstMatch
+        XCTAssertTrue(yes.waitForExistence(timeout: 5))
+        yes.tap()
+        XCTAssertTrue(play.waitForNonExistence(timeout: 10))
+    }
+
+    func testCredits() {
+        launch()
+        app.buttons["גודל אותיות ומקורות"].tap()
+        app.buttons["אותיות גדולות יותר"].tap()
+        app.buttons["גודל אותיות ומקורות"].tap()
+        app.buttons["קרדיטים ומקורות"].tap()
+        XCTAssertTrue(app.buttons["סגור"].waitForExistence(timeout: 10))
+        audit("11-credits")
+        app.buttons["סגור"].tap()
+        shot("12-bigger")
+    }
 }

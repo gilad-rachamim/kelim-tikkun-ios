@@ -14,11 +14,14 @@ targets:
   Tikkun:
     type: application
     platform: iOS
-    sources: [Sources, Assets.xcassets]
+    sources: [Sources, Resources, Assets.xcassets]
     info:
       path: Info.plist
       properties:
         CFBundleDisplayName: תיקון קוראים
+        CFBundleDevelopmentRegion: he
+        NSMicrophoneUsageDescription: "כדי להקליט את התרגול שלכם ולהשמיע אותו. ההקלטות נשמרות רק בטלפון."
+        UIAppFonts: [TikkunScroll-Medium.ttf, TikkunChumash-Regular.ttf]
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
